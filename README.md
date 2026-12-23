@@ -3,7 +3,7 @@
 Premium single-page React + Vite website for the Tirupati legal-services practice.
 
 ## Requirements
-- Node.js 18.18+ (Node.js 20 LTS recommended)
+- Node.js 22
 - npm
 
 ## Run locally
@@ -28,8 +28,8 @@ The production output is generated in `dist/`.
 5. Output directory: `dist`.
 6. Deploy.
 
-## Before going live — required edits
-1. Set SITE_URL to the full public HTTPS origin in the deployment environment and rebuild to generate the canonical link, social image URL and sitemap.
+## Launch checklist
+1. The domain https://kagithi-ramesh-advocate.vercel.app/ is already configured. No environment variables are needed. After deploying to the existing project, verify the URL-prefix property in Search Console and submit sitemap.xml.
 2. Replace the Google Maps search fallback in `src/App.jsx` with the exact Google Business Profile review URL if available. The current Show More button opens a Google Maps search for the supplied business name and address.
 3. The gallery uses eight supplied photos. Replace small originals in public/images with higher resolution WebP files when available.
 4. Confirm the exact office address, phone number, hours and review information before publishing.
@@ -49,3 +49,8 @@ The production output is generated in `dist/`.
 - The three reviews are excerpts as supplied, and ellipses indicate that the supplied source text was truncated.
 - The Google rating and review count are displayed as business-profile information supplied for this website; they are not live-synced.
 - No legal outcome, qualification, years of practice or award is claimed unless separately verified.
+
+## Production files
+
+Use the root project folder with npm run build for Vercel. The included dist directory also works on static hosting at the domain root. The build prerenders page content and then React enables interactions. If the domain changes, update index.html, public/robots.txt and public/sitemap.xml. The Google verification meta tag must remain in the published HTML.
+The About illustration and link preview are generated artwork. The gallery photographs are originals.

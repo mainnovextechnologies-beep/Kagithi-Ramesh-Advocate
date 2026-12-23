@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://kagithi-ramesh-advocate.vercel.app/sitemap.xml

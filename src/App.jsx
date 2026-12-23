@@ -91,7 +91,7 @@ function App() {
             </div>
           </div>
           <a className="portrait" href="#gallery" aria-label="View the office gallery">
-            <img src="/images/portrait.webp" alt="Advocate Kagithi Ramesh at his desk" fetchpriority="high"/>
+            <img src="/images/portrait.webp" alt="Advocate Kagithi Ramesh at his desk" width="340" height="510"/>
             <span>View gallery <ArrowRight size={17}/></span>
           </a>
         </div>
@@ -109,7 +109,7 @@ function App() {
       <section className="section about-section" id="about">
         <div className="container about-grid">
           <div className="about-art">
-            <div className="about-art-inner"><Scale size={88} strokeWidth={1} /><span>JUSTICE · INTEGRITY · SERVICE</span></div>
+            <img className="law-art" src="/images/legal.webp" alt="Brass scales beside an open law book" loading="lazy" decoding="async" />
             <div className="about-art-note"><Landmark size={19} /><span>Legal services in<br /><strong>Tirupati, Andhra Pradesh</strong></span></div>
           </div>
           <div className="about-content">

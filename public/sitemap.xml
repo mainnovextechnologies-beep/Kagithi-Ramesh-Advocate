@@ -1,8 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://kagithi-ramesh-advocate.vercel.app/</loc>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
-    </url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://kagithi-ramesh-advocate.vercel.app/</loc><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/portrait.webp</image:loc></image:image><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/1.webp</image:loc></image:image><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/2.webp</image:loc></image:image><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/3.webp</image:loc></image:image><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/4.webp</image:loc></image:image><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/5.webp</image:loc></image:image><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/6.webp</image:loc></image:image><image:image><image:loc>https://kagithi-ramesh-advocate.vercel.app/images/7.webp</image:loc></image:image></url></urlset>
